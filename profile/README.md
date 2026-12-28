@@ -22,5 +22,5 @@
 
 ## 状态
 
-- 最近更新：daoApps.github.io（2026-12）
-- 其余仓库停在 2026-04，欢迎 Issue / PR 认领维护。
+- 站点持续维护：daoApps.github.io（最近更新 2026-12）
+- 2026-12-28 补齐各仓 README / LICENSE / topics；应用与支付仓的业务代码仍停在 2026-04，欢迎 Issue / PR 认领维护。
